@@ -1,6 +1,6 @@
 # 🍃 Kala Rintik Tea — Aplikasi Desktop E-Commerce Teh Nusantara
 
-Aplikasi desktop pemesanan dan katalog teh Nusantara berbasis **C# Windows Forms (.NET 8)** dengan arsitektur berlapis (*Layered Architecture*), manajemen database relasional **PostgreSQL** (`Npgsql`), serta dukungan penuh antarmuka grafis di **Visual Studio** (*Designer.cs*) dan **Visual Studio Code**.
+Aplikasi desktop pemesanan dan katalog teh Nusantara berbasis **C# Windows Forms (.NET 10)** dengan arsitektur berlapis (*Layered Architecture*), manajemen database relasional **PostgreSQL** (`Npgsql`), serta dukungan penuh antarmuka grafis di **Visual Studio** (*Designer.cs*) dan **Visual Studio Code**.
 
 ---
 
